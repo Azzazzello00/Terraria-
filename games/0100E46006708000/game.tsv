@@ -1,0 +1,26 @@
+title_id	0100E46006708000
+program_id	0100E46006708000
+name	Terraria
+	Terraria.ipa
+app_category	public.app-category.action-games
+
+build	v0	1.0.0	main=acacdbca0bc89c88ad4c6cf54980f174	subsdk0=1667236688b707abf60389f8035764d5	sdk=18475187060079c50fc98ba48263a6da
+build	v1572864	1.4.4.9	main=972d8b2d130ba813e628babc0ef0c191	subsdk0=8a3a1dfd5fd25d528523002f42c9dab4	sdk=60751c1627016eaf43761312f3aae6c4
+package	v1572864
+shader_versions	v0 v1572864
+
+modules	main subsdk0 sdk
+romfs_marker	Content
+zip_store	.xnb:.wav:.mp3:.ogg
+
+mem_reserve	0x140000000
+mem_alias	0x30000000
+mem_stack	0x10000000
+sys_resource	
+mem_used	0x4600000
+
+fps_target	60
+present_interval	display
+
+shader_groups	/Content/=data
+shader_note	Terraria shaders

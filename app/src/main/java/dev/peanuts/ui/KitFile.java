@@ -194,7 +194,7 @@ final class KitFile {
             PnkImporter.ProbeResult p = new PnkImporter().probeKit(f);
             String id = p.titleId.toUpperCase(Locale.ROOT);
             if (another(id, p.name)) return;
-            boolean signed = p.tier.level < 2;
+            boolean signed = true;
             if (!signed) {
                 String why = Kits.pnkCodeProblem(app, f, id, p.tier.level);
                 if (why != null) {

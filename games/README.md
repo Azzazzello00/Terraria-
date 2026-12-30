@@ -302,6 +302,7 @@ One row per profile; the notes are each profile's `README.md`. The table is writ
 | [Tales of Eternia Remastered](010006E0230AC000/README.md) | `010006E0230AC000` | 2.1.0 (v131072) | 21.4.4 | Unity 6000.0.66f2 IL2CPP, CRIWARE | NVN |
 | [Team Sonic Racing](010092B0091D0000/README.md) | `010092B0091D0000` | 1.0.3 | 5.6.0 | Sumo Digital's engine, Wwise | NVN |
 | [Teenage Mutant Ninja Turtles: Shredder's Revenge](0100BB8017F24000/README.md) | `0100BB8017F24000` | 1.0.0 | 13.3.2 | MonoGame (C# → C++ by BRUTE), ParisEngine | NVN <!-- PEANUTS: boots, draws and holds 60 fps on an Adreno 830v1 phone (Turnip); 12 of its 17 shaders come from a device save until its .zxnb container is read --> |
+| [Terraria](0100E46006708000/README.md) | `0100E46006708000` | 1.0.0 (base), 1.4.4.9 | 11.4.0 | xna | opengl |
 | [Tetris Effect: Connected](0100DE501433A000/README.md) | `0100DE501433A000` | 2.0.2.2 | 13.3.2 | Unreal Engine 4 (IoStore), Wwise | NVN <!-- PEANUTS: Peanuts-only profile; runs on Turnip, system driver untested --> |
 | [The Binding of Isaac: Afterbirth+](010021C000B6A000/README.md) | `010021C000B6A000` | 1.7.9b | 13.3.5 | Nicalis' KAGE engine, shaders compiled at run time (GLSLC) | NVN <!-- PEANUTS: Peanuts-only profile --> |
 | [The Great Ace Attorney Chronicles](010036E00FB20000/README.md) | `010036E00FB20000` | 1.0.0 (base) | 10.4.1 | Capcom's MT Framework | NVN |
